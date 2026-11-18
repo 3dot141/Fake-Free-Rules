@@ -4,7 +4,7 @@
 # usa-transfer`select`[]美国`(美国|USA|United States|American)
 
 # 定制内容，放第一个
-AI`select`[]AI-Chain`[]AI-Chain-SG`[]新加坡`[]香港`[]台湾`[]日本`[]美国`[]其他`(.*)`[]DIRECT
+AI`select`[]AI-Chain-JP`[]AI-Chain-SG`[]新加坡`[]香港`[]台湾`[]日本`[]美国`[]其他`(.*)`[]DIRECT
 Apple`select`[]OutSide`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]DIRECT
 Google`select`[]OutSide`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]DIRECT
 Microsoft`select`[]OutSide`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]DIRECT
@@ -13,7 +13,7 @@ Github`select`[]OutSide`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加�
 Games`select`[]OutSide`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]DIRECT
 
 # 通用
-OutSide`select`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]AI-Chain`[]Domestic
+OutSide`select`[]AutoTest`[]香港`[]台湾`[]日本`[]美国`[]新加坡`[]其他`[]AI-Chain-JP`[]Domestic
 AutoTest`url-test`.*`http://www.gstatic.com/generate_204`300,5
 
 # 国内/外（Foreign 组已删：无任何 ruleset 引用，空转组）
